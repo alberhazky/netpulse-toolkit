@@ -1,5 +1,9 @@
 # NetPulse Toolkit
 
+[![NetPulse CI](https://github.com/alberhazky/netpulse-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/alberhazky/netpulse-toolkit/actions/workflows/tests.yml)
+![License](https://img.shields.io/badge/License-MIT-blue.svg)
+![Version](https://img.shields.io/badge/version-0.1.0-blue)
+
 An open-source, lightweight Python toolkit for network diagnostics, connectivity testing, and troubleshooting.
 
 ## Overview
